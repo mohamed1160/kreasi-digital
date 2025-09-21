@@ -1,0 +1,72 @@
+.navbar{
+  width: 100%;
+  position: fixed;
+  z-index: 1000;
+}
+.navbar .container{
+    background-color: #fff;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2.19rem 0;
+}
+.navbar i{
+    display: none;
+    width: 3rem;
+    height: 3rem;
+    padding: 0.75rem 0.75rem 0.6875rem 0.6875rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0px 16px 30px -10px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: 0.4s;
+    color: var(--icons-color);
+}
+.navbar i:hover {
+    background-color: #0042e8e5;
+    color: #fff;
+}
+.logo{
+    color: var(--logo-color);
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+.navbar ul{
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+}
+.navbar a{
+    color: var(--main-sections-list);
+    font-size: 1rem;
+    font-weight: 400;
+}
+.navbar a.active{
+    color: var(--active-color);
+    font-weight: 700;
+    
+}
+.navbar a{
+    transition: 0.4s;
+}
+.navbar a:hover{
+    color: var(--active-color);
+}
+.navigation-btn{
+    padding: 1rem 2rem;
+    border-radius: 1.5rem;
+    border: 1px solid #383838;
+    background-color: white;
+    cursor: pointer;
+    transition: 0.4s;
+    font-size: 1rem;
+    font-weight: 500;
+    /* width: 100%; */
+}
+.navigation-btn:hover{
+    background-color: var(--main-color);
+    color: #fff;
+}

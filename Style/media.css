@@ -1,0 +1,276 @@
+
+@media  (max-width: 1280px) {
+    /* *{
+        overflow: hidden;
+    } */
+    .navbar .container{
+        max-width: calc(100% - 4rem);
+        background-color: #fff;
+        /* overflow: hidden; */
+    }
+    .hero_banner{
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .hero_banner_left{
+        visibility: hidden;
+    }
+    .hero_banner_right{
+        visibility: hidden;
+    }
+    .hero_banner_middle {
+        font-size: 12px;
+        width: 100%;
+    }
+    .hero_banner_middle {
+        /* font-size: 1rem; */
+        padding-left: 3.5rem;
+    }
+    
+    .hero_banner .container::before{
+        visibility: hidden;
+    }
+    .hero_banner .container::after{
+        visibility: hidden;
+    }
+     .work_info{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+     }
+    .work_img{
+        display: none;
+       
+    }
+    .icons-bar .icon-testimonial{
+        display: none;
+    }
+    .work_content{
+        width: 50%;
+        
+    }
+    .trusted_partner p{
+        width: 200%;
+    }
+    .success p , .success h2 {
+        display: none;
+    }
+    .img1{
+        display: none;
+    }
+    .img2{
+        display: none;
+    }
+    .img3{
+        display: none;
+    }
+    .div1{
+        width: 100%;
+    }
+    .div2{
+        display: none;
+    }
+    .div3{
+        display: none;
+    }
+    .project_text p:nth-of-type(2){
+        width: 70%;
+        align-items: center;
+        justify-content: center;
+    }
+    .parent {
+        align-items: center;
+        justify-content: center;
+    }
+    .exploration-ui{
+        padding: 0 1rem;
+        width: 100%;
+    }
+    /* .line-1 .frame3{
+        display: none;
+    }
+    .line-2 .frame4 {
+        display: none;
+    } */
+    /* .ui-images{
+        display: none;
+    } */
+     /* .two .timeline{
+        display: none;
+     } */
+    .footer .col .kreasi-text{
+        width: 70%;
+    }
+    .footer .col p{
+        font-size: 0.8rem;
+        line-height: 1rem;
+    }
+    .trusted .three{
+        padding-left: 0;
+        gap: 1rem;
+    }
+   
+}
+
+ 
+ @media  (max-width: 768px)   {
+    /* html{
+        font-size: 12px;
+    } */
+    .container{
+        max-width: calc(100% - 5rem);
+    margin: auto;
+    }
+    .navbar ul{
+        display: none;
+    }
+    .navigation-btn{
+        display: none;
+    }
+    .navbar i{
+        display: flex;
+    }
+    .logo{
+        font-size: 1rem;
+        font-weight: 900;
+    }
+    .hero_banner{
+        align-items: center;
+        justify-content: center;
+    }
+    .hero_banner .hero_banner_middle h2{
+        font-size: 2rem;
+    }
+    .hero_banner .hero_banner_middle .hero_banner_menu{
+        display: none;
+    }
+    .hero_banner .hero_banner_middle .mid_title , .hero_banner .hero_banner_middle .mid_caption{
+        font-size: 0.9rem;
+        line-height: 170%;
+    }
+    .trusted .communication img{
+        width: 30%;
+    }
+    .trusted .communication{
+        gap: 1rem;
+    }
+    .meet{
+        width: 10%;
+    }
+    .trusted .work_info .work_img{
+        display: none;
+    }
+    .trusted .work_info .work_content{
+        width: 100%;
+    }
+    .trusted .work_info .work_content .trusted_partner h2{
+        font-size: 1.8rem;
+    }
+    .trusted .work_info .work_content .trusted_partner p{
+        font-size: 0.8rem;
+    }
+    .trusted .work_info .work_content .trusted_partner_btn button{
+        font-size: 0.8rem;
+    }
+    .two .timeline{
+        display: none;
+    }
+    .three .image_container .nums{
+        width: 6rem;
+        height: 6rem;
+    }
+    .three .image_container .nums span{
+       font-size: 0.8rem;
+    }
+    .three .image_container .nums p{
+       font-size: 0.6rem;
+    }
+    .three .live_work_container p{
+       font-size: 0.8rem;
+       width: auto;
+    }
+    .three .live_work_container h2{
+       font-size: 0.9rem;
+    }
+    .project .parent .div1{
+        width: 95%;
+    }
+    .project .parent .div1 img{
+        width: 100%;
+    }
+    .project .parent .div1 .items-div1 h2{
+        width: 100%;
+        font-size: 1.5rem;
+    }
+    .project .parent .div1 .items-div1 p{
+        width: 100%;
+        font-size: 1rem;
+    }
+    .exploration .exploration-ui{
+        padding: 0 1rem;
+    }
+    .exploration .exploration-ui h2{
+        font-size: 2rem;
+        line-height: 2.5rem;
+    }
+    .exploration .exploration-ui .ui-text .ui-explane{
+        font-size: 0.8rem;
+        width: 100%;
+    }
+    .exploration .exploration-ui .ui-project button{
+        font-size: 0.7rem;
+        padding: 0.5rem 1rem;
+    }
+    .testimonial .first-par span{
+        font-size: 0.8rem;
+    }
+    .testimonial .first-par h2{
+        font-size: 2rem;
+    }
+    .testimonial .first-par p{
+        font-size: 0.9rem;
+        width: 80%;
+    }
+    .testimonial .second-par p{
+        font-size: 1rem;
+        width: 40%;
+        line-height: 110%;
+    }
+    .testimonial .third-par p{
+        font-size: 1.5rem;
+    }
+    .testimonial .third-par p{
+        font-size: 0.9rem;
+        /* width: 40%; */
+        line-height: 110%;
+    }
+    .last .area .last-content .last-content-text h2{
+        font-size: 0.9rem;
+    }
+    .last .area .last-content .last-content-text p{
+        font-size: 0.8rem;
+        color: #fffffff8;
+        line-height: 110%;
+    }
+    .footer .col-1{
+        display: none;
+    }
+
+    .two{
+        padding: 0rem 0;
+    }
+    .two .reason p{
+        margin-bottom: 0;
+    }
+    .trusted .three{
+        padding: 0rem 0;
+
+    }
+    .project{
+        padding: 0 0;
+    }
+
+ }
+        
